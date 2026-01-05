@@ -1,0 +1,88 @@
+/* CARD */
+.artist-search-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #e3e3e3;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+  height: 72px;              /* small rectangle */
+  box-sizing: border-box;
+  cursor: pointer;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+
+.artist-search-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.artist-search-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;     
+  object-fit: cover;
+ 
+}
+
+.artist-search-avatar-initial {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  background: #e6e0ff;  
+  color: #3f00ff;        
+}
+
+
+.artist-search-name {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #111;
+}
+
+
+.artist-search-meta {
+  font-size: 13px;
+  color: #979494;
+  margin-top: 2px;
+}
+
+.artist-search-info {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.artist-search-card .artist-search-follow-btn {
+  margin-left: auto;                 
+  background-color: #1c9df8 !important; 
+  color: #fff !important;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  min-width: 80px;
+  text-align: center;
+}
+
+
+.artist-search-card .artist-search-follow-btn:hover {
+  background-color: #0d8ae5 !important;
+}
+
+
+.artist-search-card .artist-search-follow-btn.followed {
+  background-color: #22c55e !important; 
+}

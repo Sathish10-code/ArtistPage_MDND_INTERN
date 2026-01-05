@@ -1,0 +1,227 @@
+
+
+/* Search bar container */
+.search-bar-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+/* Mobile version */
+.search-bar-container.mobile {
+  flex-direction: row;
+  gap: 8px;
+  width: 100%;
+}
+
+/* Mobile filter section */
+.mobile-filter-section {
+  display: flex;
+  align-items: center;
+  height: 40px; /* matches input height */
+}
+
+.mobile-filter-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #e20808; /* Red filter icon color */
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.mobile-filter-btn:hover {
+  color: #c40606;
+}
+
+.mobile-filter-btn:active {
+  transform: scale(0.95);
+}
+
+.filter-slash {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 7px;
+  height: 44px; /* SAME as search bar */
+  font-size: 38px; /* BIG slash */
+  font-weight: 400;
+  line-height: 1;
+  color: #999;
+  margin: 0 2px;
+}
+
+/* Search input container */
+.search-input-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+/* Desktop search input */
+.search-input {
+  width: 100% !important;
+  padding: 9px 60px 7px 22px !important;
+  border: 1px solid #ccc !important;
+  border-radius: 25px !important;
+  font-size: 18px !important;
+  outline: none;
+  background: #fff !important;
+  box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.06) !important;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: black;
+  box-shadow: 0 0 2px rgba(35, 35, 36, 0.3);
+}
+
+/* Mobile search input */
+.search-input.mobile {
+  flex: 1;
+  padding: 8px 50px 8px 18px !important;
+  font-size: 16px !important;
+  height: 38px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-input.mobile:focus {
+  border-color: black;
+  box-shadow: 0 0 2px rgba(35, 35, 36, 0.3);
+}
+
+/* Desktop search button */
+.search-btn {
+  position: absolute;
+  right: 0;
+  height: calc(100%);
+  width: 55px;
+  border-radius: 0 25px 25px 0;
+  border: none;
+  background-color: #4108F1;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.search-btn:hover:not(:disabled) {
+  background-color: #3506CC;
+}
+
+.search-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Mobile search button */
+.search-btn.mobile {
+  position: absolute;
+  right: 0;
+  height: 100%;
+  width: 40px;
+  border-radius: 0 6px 6px 0;
+  background-color: #4108F1;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.search-btn.mobile:hover:not(:disabled) {
+  background-color: #3506CC;
+}
+
+.search-btn.mobile:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Search hint text */
+.search-hint {
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+}
+
+/* Custom classes for OrganiserSearchPage */
+.organiser-search-bar-desktop .search-input {
+  border-radius: 25px !important;
+  padding: 9px 60px 7px 22px !important;
+  font-size: 18px !important;
+}
+
+.organiser-search-bar-desktop .search-btn {
+  border-radius: 0 25px 25px 0;
+}
+
+.organiser-search-bar-mobile .search-input {
+  height: 38px;
+  padding: 8px 50px 8px 18px !important;
+  font-size: 16px !important;
+  border-radius: 6px !important;
+}
+
+.organiser-search-bar-mobile .search-btn {
+  border-radius: 0 6px 6px 0;
+}
+
+/* Custom classes for ArtistSearchPage */
+.artist-search-bar .search-input {
+  border-radius: 6px !important;
+  padding: 8px 50px 8px 18px !important;
+  font-size: 16px !important;
+}
+
+.artist-search-bar .search-btn {
+  border-radius: 0 6px 6px 0;
+}
+
+.artist-search-input {
+  /* Additional custom styles for artist search input */
+}
+
+.artist-search-button {
+  /* Additional custom styles for artist search button */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .search-bar-container {
+    flex-direction: row;
+    gap: 8px;
+  }
+  
+  .search-input.mobile {
+    font-size: 16px !important;
+    padding: 8px 50px 8px 18px !important;
+  }
+  
+  .search-btn.mobile {
+    width: 40px;
+  }
+}
+
+@media (min-width: 769px) {
+  .search-bar-container.desktop {
+    max-width: 720px;
+    margin: 25px auto 0 auto;
+  }
+}
